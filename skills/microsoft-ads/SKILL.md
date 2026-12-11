@@ -100,16 +100,16 @@ schemas — treat the summary below as guidance, not gospel. They cover:
   tags. Both are created **paused** unless `status` is `enabled`; keep the
   default and enable them only when the user asks.
 
-There are no campaign creation, keyword (positive), bid or ad editing actions
-on Microsoft Ads. A new ad group therefore has no keywords from here: say so,
-and tell the user to add keywords in Microsoft Advertising before enabling it.
+There are no campaign creation, keyword (positive), bid editing or ad editing
+actions on Microsoft Ads. A new ad group therefore has no keywords from here:
+say so, and tell the user to add keywords in Microsoft Advertising before
+enabling it.
 
-Campaign and ad group status, budget and `create_ad_group` accept an id or
-a name (the action resolves `campaign_name` / `ad_group_name` at execution
-time); ad, negative keyword and ad creation actions need numeric ids, so a separate lookup
-call usually isn't needed — but if the target is ambiguous (e.g. "the
-underperforming ad group"), read and rank first, then confirm the specific
-one.
+Campaign and ad group status, budget and `create_ad_group` accept an id or a
+name (the action resolves `campaign_name` / `ad_group_name` at execution time);
+ad, negative keyword and ad creation actions need numeric ids, so a separate
+lookup call usually isn't needed — but if the target is ambiguous (e.g. "the
+underperforming ad group"), read and rank first, then confirm the specific one.
 
 Budget mechanics:
 
@@ -134,10 +134,10 @@ Write workflow — every time:
 4. Only after an explicit yes, call `execute_action` and report the result,
    including any shared-budget side effects or skipped keywords it reports.
 
-Budget changes and changes that turn spend on (enabling a campaign, ad group
-or ad) can come back first as a preview with a `confirmation_token`. Show the
-preview, and only after the user approves it call `execute_action` again with
-that token.
+Budget changes and changes that turn spend on (enabling a campaign, ad group or
+ad, or creating an ad group or ad as enabled) can come back first as a preview
+with a `confirmation_token`. Show the preview, and only after the user approves
+it call `execute_action` again with that token.
 
 If the user says "pause the worst-performing ad group", first do the read +
 ranking, then name the specific ad group and confirm before pausing — don't

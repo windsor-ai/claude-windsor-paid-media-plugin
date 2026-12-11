@@ -32,9 +32,9 @@ are connected and the request is ambiguous, ask which one.
    dimensions (campaign, campaign group, creative, date, plus `member_*`
    demographics like industry, job title, seniority, company size). Use the
    exact ids returned.
-2. Call `get_data` with `fields`, the target account ids in `accounts`, and a date range
-   (`date_from`/`date_to` or a `date_preset`; add `date` to the fields for a
-   daily breakdown, omit it for aggregated totals).
+2. Call `get_data` with `fields`, the target account ids in `accounts`, and a
+   date range (`date_from`/`date_to` or a `date_preset`; add `date` to the
+   fields for a daily breakdown, omit it for aggregated totals).
 
 LinkedIn report specifics:
 
@@ -67,8 +67,9 @@ below as guidance:
   `set_campaign_targeting` replaces the campaign's entire audience, requires
   `interfaceLocales`, and the result must reach at least 300 members; say so
   in the confirmation. `create_creative` builds an ad from an existing post
-  and creates it as a draft. Build
-  their params only from the schema `list_actions` returns, and confirm first.
+  and creates it as a draft by default; `intended_status` ACTIVE starts
+  spend at once, so keep the default unless the user asks. Build their
+  params only from the schema `list_actions` returns, and confirm first.
 
 Budget mechanics:
 

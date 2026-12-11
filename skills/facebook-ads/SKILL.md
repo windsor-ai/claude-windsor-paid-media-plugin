@@ -99,11 +99,11 @@ the summary below as guidance, not gospel. They cover:
 - **Update existing objects:** `update_campaign` (name, bid_strategy,
   special_ad_categories, spend_cap), `update_adset` (name, targeting,
   optimization_goal, bid_amount/bid_strategy, destination_type, end_time),
-  `update_ad` (name, creative reference, conversion_domain,
-  display_sequence, tracking_specs), `update_ad_creative` (edits an ad's copy, headline,
-  description, link, image, call-to-action, URL tags, or one carousel card;
-  Meta treats creatives as immutable, so this creates a new creative and
-  re-points the ad at it).
+  `update_ad` (name, creative reference, conversion_domain, display_sequence,
+  tracking_specs), `update_ad_creative` (edits an ad's copy, headline,
+  description, link, image, call-to-action, URL tags, or one carousel card; Meta
+  treats creatives as immutable, so this creates a new creative and re-points
+  the ad at it).
 - **Organic post promotion:** `boost_post` (turn an existing organic Facebook
   or Instagram post into a paid ad in an existing engagement ad set, reusing
   the post as the creative; created paused).

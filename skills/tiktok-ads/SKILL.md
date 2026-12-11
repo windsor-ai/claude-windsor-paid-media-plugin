@@ -32,9 +32,9 @@ connected and the request is ambiguous, ask which account.
 
 ## 2. Reading performance data
 
-1. Call `get_fields` for `tiktok` to get valid field ids (e.g. campaign,
-   ad_group_name, ad, date, spend, impressions, clicks, conversions, ROAS, CPA — use
-   the exact ids returned, not these examples).
+1. Call `get_fields` for `tiktok` to get valid field ids (e.g. campaign_name,
+   ad_group_name, ad_name, date, spend, impressions, clicks, conversions, ROAS,
+   CPA — use the exact ids returned, not these examples).
 2. If the analysis needs attribution or segmentation controls, call
    `get_options` to see the connector's options and valid values.
 3. Call `get_data` with:
@@ -77,7 +77,8 @@ schemas — treat the summary below as guidance, not gospel. They cover:
 - **Create:** `create_campaign` (name, `objective_type` such as TRAFFIC,
   WEB_CONVERSIONS, LEAD_GENERATION, REACH, VIDEO_VIEWS or PRODUCT_SALES, and an
   optional `budget_mode` + `budget`), `create_ad_group` (campaign, name,
-  `optimization_goal` + `billing_event`, `location_ids`, placements, optional
+  `optimization_goal` + `billing_event`, `promotion_type` (required for most
+  objectives; WEBSITE for a landing page), `location_ids`, placements, optional
   budget, schedule, age, gender, language and bid) and `create_ad` (a
   single-video ad from an existing `video_id` with a cover `image_id`, or from
   an existing TikTok post via `tiktok_item_id`, plus identity, `ad_text` up to

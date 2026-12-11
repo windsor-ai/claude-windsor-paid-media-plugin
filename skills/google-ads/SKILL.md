@@ -117,13 +117,13 @@ schemas, and treat the summary below as a guide. They cover:
   image uploaded again returns the existing `asset_id`.
 - **Status:** `pause_campaign` / `enable_campaign`, `pause_ad_group` /
   `enable_ad_group`, `pause_ad` / `enable_ad`.
-- **Keywords:** `push_keywords` (add positive keywords to an ad group; they are created
-  paused by default),
-  `update_keywords`, `remove_keywords`, `push_negative_keywords` and
-  `remove_negative_keywords` (campaign- or ad-group-level). `push_negative_keywords` can
-  also add terms to a shared negative keyword list (`level` `shared_set` with
-  `shared_set_id`), which blocks them in every campaign the list is attached
-  to; name those campaigns in the confirmation.
+- **Keywords:** `push_keywords` (add positive keywords to an ad group; they are
+  created paused by default), `update_keywords`, `remove_keywords`,
+  `push_negative_keywords` and `remove_negative_keywords` (campaign- or
+  ad-group-level). `push_negative_keywords` can also add terms to a shared
+  negative keyword list (`level` `shared_set` with `shared_set_id`), which
+  blocks them in every campaign the list is attached to; name those campaigns in
+  the confirmation.
 - **Targeting and schedule:** `set_campaign_geo_targeting`,
   `set_campaign_language_targeting`, `set_ad_schedule`.
 - **Network and location settings:** `update_campaign_settings` turns Google
@@ -177,7 +177,10 @@ schemas, and treat the summary below as a guide. They cover:
   `update_conversion_action` add or change a conversion action, and
   `set_conversion_goal_biddable` sets whether a conversion goal counts for
   bidding. Read each one's description and schema in `list_actions` before
-  building params. Changing which goals count for bidding changes what Smart
+  building params. A new conversion action is created enabled and counts for
+  bidding unless `primary_for_goal` is false, and a WEBPAGE action records
+  nothing until the site's event tag is installed; say both in the
+  confirmation. Changing which goals count for bidding changes what Smart
   Bidding campaigns optimize for, so name the goal and the campaigns that
   use it in the confirmation.
 
