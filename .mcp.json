@@ -1,0 +1,7 @@
+{
+  "windsor-paid-media": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/paid_media/",
+    "description": "Windsor.ai for Paid Media: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads, Amazon Ads and ChatGPT Ads data and write actions"
+  }
+}
