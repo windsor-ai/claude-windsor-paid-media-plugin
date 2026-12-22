@@ -1,6 +1,6 @@
 ---
 name: paid-media-get-started
-description: Set up Windsor.ai for Paid Media and get to a first answer - sign in to the Windsor.ai paid media MCP server, connect or reconnect Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads, Amazon Ads or ChatGPT Ads accounts, resolve which account a request means, and run a first campaign report. Use when the user has just installed the plugin, says "set up", "get started" or "connect my ad accounts", sees no data, or hits a sign-in or permission error.
+description: Set up Windsor.ai for Paid Media and get to a first answer - sign in to the Windsor.ai paid media MCP server, connect or reconnect Meta Ads, Google Ads, TikTok Ads, Amazon Ads, LinkedIn Ads, Microsoft Ads or ChatGPT Ads accounts, resolve which account a request means, and run a first campaign report. Use when the user has just installed the plugin, says "set up", "get started" or "connect my ad accounts", sees no data, or hits a sign-in or permission error.
 ---
 
 # Get started with Windsor.ai for Paid Media
@@ -12,7 +12,7 @@ Get the user from a fresh install to a first real answer in as few steps as poss
 - If `/mcp` does not list `windsor-paid-media`, the plugin is not loaded: ask them to run `/plugin` and check that the plugin is enabled, then restart Claude Code.
 
 ## 2. See what is connected
-- Call `get_connectors` with include_not_yet_connected=True. List the connected ad accounts per platform, and which of the seven platforms (Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads, Amazon Ads, ChatGPT Ads) have no account yet.
+- Call `get_connectors` with include_not_yet_connected=True. List the connected ad accounts per platform, and which of the seven platforms (Meta Ads, Google Ads, TikTok Ads, Amazon Ads, LinkedIn Ads, Microsoft Ads, ChatGPT Ads) have no account yet.
 - If nothing is connected, ask which platform matters most and continue with step 3.
 
 ## 3. Connect or reconnect an ad account

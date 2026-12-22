@@ -1,6 +1,6 @@
 # Windsor.ai for Paid Media
 
-Create, change and report on ad campaigns in Google Ads, Meta Ads (Facebook and Instagram), TikTok Ads, LinkedIn Ads, Microsoft Ads (Bing), Amazon Ads and ChatGPT Ads from Claude through [Windsor.ai](https://windsor.ai). The plugin connects only your ad accounts. Its skills, commands and agents cover paid media work: reporting, pacing, wasted spend, search terms and campaign changes.
+Create, change and report on ad campaigns in Meta Ads (Facebook and Instagram), Google Ads, TikTok Ads, Amazon Ads, LinkedIn Ads, Microsoft Ads (Bing) and ChatGPT Ads from Claude through [Windsor.ai](https://windsor.ai). The plugin connects only your ad accounts. Its skills, commands and agents cover paid media work: reporting, pacing, wasted spend, search terms and campaign changes.
 
 For analytics, CRM, e-commerce and the other 350+ Windsor.ai sources, use the main [Windsor.ai plugin](https://github.com/windsor-ai/claude-windsor-ai-plugin). The main plugin's server also reads and changes these seven ad platforms. Install one or the other: with both, Claude sees two copies of the same tools.
 
@@ -16,13 +16,13 @@ For analytics, CRM, e-commerce and the other 350+ Windsor.ai sources, use the ma
   - Google Ads: create Search, Display and Performance Max campaigns, ad groups, asset groups and responsive search ads; edit responsive search ads, keywords, negative keywords, budgets, bidding strategies, target CPA and ROAS, locations, languages, ad schedules and tracking templates; manage Customer Match lists, ad assets and conversion actions; upload image assets
   - Meta Ads: create campaigns, ad sets, image and video ads, lead forms, and website or lookalike audiences; duplicate ad sets; edit targeting, bids, ad copy and creative; set budgets and spend caps; boost posts; archive or delete
   - TikTok Ads: create campaigns, ad groups and ads from existing videos or TikTok posts; edit ad group targeting and bids and ad text, call to action, landing page and creative; set budgets
-  - LinkedIn Ads: set campaign and campaign group budgets, schedules and targeting; create ads from existing posts
-  - Microsoft Ads: create ad groups and responsive search ads; add, pause, rebid or remove keywords; set ad group bids; add or remove negative keywords; set daily budgets; build customer list audiences from emails and target or exclude them
+  - LinkedIn Ads: create campaign groups and campaigns (as drafts); set campaign and campaign group budgets, schedules and targeting; create ads from existing posts
+  - Microsoft Ads: create Search campaigns (paused), ad groups and responsive search ads; change bid strategies; add, pause, rebid or remove keywords; set ad group bids; add or remove negative keywords; set daily budgets; build customer list audiences from emails and target or exclude them
   - Amazon Ads (Sponsored Products): set daily budgets, keyword and product target bids and placement adjustments; add keywords and negative keywords; pause or archive keywords and targets
   - ChatGPT Ads: create campaigns, ad groups and chat card ads; set campaign spend limits
   - Every platform: pause or enable campaigns, and ad groups or ad sets where the platform supports it
 
-Changes to budgets, bids, targets, targeting and ad schedules, and changes that turn on spend, come back from Windsor.ai as a preview that you approve before anything runs. New campaigns, ad sets, ad groups and ads on Google Ads, Meta Ads, TikTok Ads, Microsoft Ads and ChatGPT Ads are created paused, and new LinkedIn Ads creatives as drafts. Four exceptions: a new Google Ads asset group serves as soon as its campaign is enabled, a new Google Ads ad asset (sitelink, callout and so on) has no paused state, new Amazon Ads keywords start enabled, and a ChatGPT Ads ad must be created active to serve, because it cannot be activated later. The current write actions per platform are listed in the [Windsor.ai documentation](https://windsor.ai/documentation/mcp/write-actions/).
+Any change can come back from Windsor.ai as a preview that you approve before anything runs. Each action's `affects_spend` flag shows which ones can: enabling or creating a campaign, ad group, ad set, ad or creative, budgets, bids, targets and bidding strategies, and also settings such as locations, ad schedules, audiences, keywords and conversion actions. Claude asks you to approve every change, and approve the preview too when one comes back. New campaigns, ad sets, ad groups and ads on Google Ads, Meta Ads, TikTok Ads, Microsoft Ads and ChatGPT Ads are created paused, and new LinkedIn Ads campaign groups, campaigns and creatives as drafts. Four exceptions: a new Google Ads asset group serves as soon as its campaign is enabled, a new Google Ads ad asset (sitelink, callout and so on) has no paused state, new Amazon Ads keywords start enabled, and a ChatGPT Ads ad must be created active to serve, because it cannot be activated later. The current write actions per platform are listed in the [Windsor.ai documentation](https://windsor.ai/documentation/mcp/write-actions/).
 
 ## Installation
 
@@ -65,7 +65,7 @@ Claude loads these automatically when a request matches, or you can call them by
 | `/paid-media-insights` | Reports, rankings, comparisons and trends across ad platforms |
 | `/paid-media-optimize` | Find and fix wasted ad spend, with approval |
 | `/paid-media-manage` | Confirmed changes on any connected ad account |
-| `/google-ads`, `/facebook-ads`, `/tiktok-ads`, `/linkedin-ads`, `/microsoft-ads`, `/amazon-ads`, `/chatgpt-ads` | Platform-specific fields, write actions and units |
+| `/facebook-ads`, `/google-ads`, `/tiktok-ads`, `/amazon-ads`, `/linkedin-ads`, `/microsoft-ads`, `/chatgpt-ads` | Platform-specific fields, write actions and units |
 
 ## Agents
 
@@ -74,7 +74,7 @@ Claude loads these automatically when a request matches, or you can call them by
 
 ## Supported Platforms
 
-Google Ads · Meta Ads (Facebook and Instagram) · TikTok Ads · LinkedIn Ads · Microsoft Ads (Bing) · Amazon Ads (Sponsored Products, Sponsored Brands, Sponsored Display; changes on Sponsored Products only) · ChatGPT Ads
+Meta Ads (Facebook and Instagram) · Google Ads · TikTok Ads · Amazon Ads (Sponsored Products, Sponsored Brands, Sponsored Display; changes on Sponsored Products only) · LinkedIn Ads · Microsoft Ads (Bing) · ChatGPT Ads
 
 ## Examples
 
